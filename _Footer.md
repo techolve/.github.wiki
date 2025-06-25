@@ -1,1 +1,1 @@
-&copy; 2025 Techolve
+&copy; 2025 Techolve. All rights reserved.
